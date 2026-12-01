@@ -16,7 +16,7 @@ const rows = [
 const types=['Event - Aufbau','ReserWUtion','Auftrag','Event - Abbau'];
 const fields=['Assembly Time Start (Aufbau)','Start Time','Einsatzzeit','Dismantling Time (Abbau)'];
 const $=sel=>document.querySelector(sel), done=new Set();
-let mode='range', bounds=[-14,3], showFields=true;
+let mode='today', bounds=[0,0], showFields=true;
 const day=n=>{const d=new Date();d.setDate(d.getDate()+n);return d.toLocaleDateString('de-AT',{day:'2-digit',month:'2-digit',year:'numeric'})};
 const signed=n=>n>0?'+'+n:String(n);
 function draw(){
